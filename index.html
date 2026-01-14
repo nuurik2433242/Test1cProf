@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Тест по 1С:Проф (Платформа)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1>Тест по 1С:Проф (Платформа)</h1>
+      <p class="app__subtitle">
+        Отвечайте на вопросы, варианты ответов каждый раз перемешиваются.
+        В конце вы увидите, какие ответы были верными, а какие — нет.
+      </p>
+    </header>
+
+    <main class="app__main">
+      <section id="quiz-container" class="quiz quiz--loading">
+        <div class="quiz__loader">Загрузка теста…</div>
+      </section>
+
+      <section id="results-container" class="results results--hidden"></section>
+    </main>
+
+    <footer class="app__footer">
+      <small>
+        Вопросы и правильные ответы берутся из PDF
+        «1сПроф Платформа.pdf». Их нужно один раз перенести в файл
+        <code>questions.js</code>.
+      </small>
+    </footer>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
